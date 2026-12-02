@@ -143,7 +143,7 @@
       "num": 7,
       "type": "작업",
       "title": "[FALCON] 시린지 필터 선정",
-      "desc": "",
+      "desc": "12/2 구매 발주",
       "status": "진행 중",
       "priority": "보통",
       "assignee": "나",
@@ -155,7 +155,7 @@
       "sprintId": "0bco7dvg",
       "order": 21,
       "created": 1793595545264,
-      "updated": 1793608572269,
+      "updated": 1796176129676,
       "comments": [
         {
           "id": "py4mx9bk",
@@ -165,6 +165,10 @@
         }
       ],
       "history": [
+        {
+          "at": 1796176129676,
+          "text": "설명을 수정했습니다"
+        },
         {
           "at": 1793608572269,
           "text": "요약을 “[FALCON] 시린지 필터 선정”(으)로 변경했습니다"
@@ -1245,5 +1249,5 @@
   "keyFormat": "ME",
   "issueSeq": 29,
   "cleanedAbbr": true,
-  "savedAt": 1795593661796
+  "savedAt": 1796176129676
 }
